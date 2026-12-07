@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-11-30T12:11:51.750Z",
+ "generated": "2026-12-07T12:00:25.741Z",
  "laws": [
   {
    "id": "cf",
@@ -8,10 +8,10 @@
    "short": "CF/88",
    "topic": "Constituição Federal",
    "title": "Constituição da República Federativa do Brasil de 1988",
-   "articles": 411,
+   "articles": 415,
    "maxArt": 250,
-   "hash": "4fb03e1e0b47cc51",
-   "updated": "2026-11-06"
+   "hash": "c845ed913270e30a",
+   "updated": "2026-12-07"
   },
   {
    "id": "cc",
@@ -285,8 +285,8 @@
    "title": "Lei nº 8.745, de 9 de dezembro de 1993",
    "articles": 15,
    "maxArt": 18,
-   "hash": "8803a81a57cd50e8",
-   "updated": "2026-11-06"
+   "hash": "38fa22a15e2b75e5",
+   "updated": "2026-12-07"
   },
   {
    "id": "l9962",
@@ -692,8 +692,8 @@
    "title": "Lei nº 11.343, de 23 de agosto de 2006",
    "articles": 100,
    "maxArt": 75,
-   "hash": "d9096b06da63f514",
-   "updated": "2026-11-06"
+   "hash": "af745ae6089a7119",
+   "updated": "2026-12-07"
   },
   {
    "id": "l7210",
