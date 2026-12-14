@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-07T12:00:25.741Z",
+ "generated": "2026-12-14T12:00:38.637Z",
  "laws": [
   {
    "id": "cf",
@@ -8,10 +8,10 @@
    "short": "CF/88",
    "topic": "Constituição Federal",
    "title": "Constituição da República Federativa do Brasil de 1988",
-   "articles": 415,
+   "articles": 421,
    "maxArt": 250,
-   "hash": "c845ed913270e30a",
-   "updated": "2026-12-07"
+   "hash": "590cef0ddc27595f",
+   "updated": "2026-12-14"
   },
   {
    "id": "cc",
@@ -21,8 +21,8 @@
    "title": "Código Civil — Lei nº 10.406, de 10 de janeiro de 2002",
    "articles": 2082,
    "maxArt": 2046,
-   "hash": "2d17b789fa6d9fef",
-   "updated": "2026-11-06"
+   "hash": "04fa9ddade6a1f85",
+   "updated": "2026-12-14"
   },
   {
    "id": "cpc",
@@ -43,8 +43,8 @@
    "title": "Código Penal — Decreto-Lei nº 2.848, de 7 de dezembro de 1940",
    "articles": 428,
    "maxArt": 361,
-   "hash": "77381e6db7c4274c",
-   "updated": "2026-11-06"
+   "hash": "de894c1171c629f3",
+   "updated": "2026-12-14"
   },
   {
    "id": "cpp",
@@ -857,8 +857,8 @@
    "title": "Consolidação das Leis do Trabalho — Decreto-Lei nº 5.452, de 1º de maio de 1943",
    "articles": 843,
    "maxArt": 922,
-   "hash": "48d784b2fe49915e",
-   "updated": "2026-11-06"
+   "hash": "fd83cc8934b46579",
+   "updated": "2026-12-14"
   },
   {
    "id": "ce",
